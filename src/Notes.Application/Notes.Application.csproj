@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Notes</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Notes.Domain\Notes.Domain.csproj" />
+    <ProjectReference Include="..\Notes.Application.Contracts\Notes.Application.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application" Version="11.0.0" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application" Version="11.0.0" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application" Version="11.0.0" />
+    <PackageReference Include="Volo.Abp.Account.Application" Version="11.0.0" />
+    <PackageReference Include="Volo.Abp.Identity.Application" Version="11.0.0" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application" Version="11.0.0" />
+    <PackageReference Include="MiniExcel" Version="1.41.4" />
+  </ItemGroup>
+
+</Project>

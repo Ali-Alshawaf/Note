@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/Notes.Domain/Notes.Domain.csproj" />
+        <Project Path="src/Notes.Application/Notes.Application.csproj" />
+        <Project Path="src/Notes.EntityFrameworkCore/Notes.EntityFrameworkCore.csproj" />
+        <Project Path="src/Notes.Domain.Shared/Notes.Domain.Shared.csproj" />
+        <Project Path="src/Notes.Application.Contracts/Notes.Application.Contracts.csproj" />
+        <Project Path="src/Notes.HttpApi/Notes.HttpApi.csproj" />
+        <Project Path="src/Notes.HttpApi.Client/Notes.HttpApi.Client.csproj" />
+        <Project Path="src/Notes.HttpApi.Host/Notes.HttpApi.Host.csproj" />
+        <Project Path="src/Notes.DbMigrator/Notes.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/Notes.Application.Tests/Notes.Application.Tests.csproj" />
+        <Project Path="test/Notes.EntityFrameworkCore.Tests/Notes.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/Notes.TestBase/Notes.TestBase.csproj" />
+        <Project Path="test/Notes.Domain.Tests/Notes.Domain.Tests.csproj" />
+        <Project Path="test/Notes.HttpApi.Client.ConsoleTestApp/Notes.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
