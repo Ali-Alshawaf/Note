@@ -16,6 +16,7 @@ using Volo.Abp.SettingManagement.EntityFrameworkCore;
 using Volo.Abp.OpenIddict.EntityFrameworkCore;
 using Volo.Abp.TenantManagement;
 using Volo.Abp.TenantManagement.EntityFrameworkCore;
+using Notes.Notes;
 
 namespace Notes.EntityFrameworkCore;
 
@@ -32,6 +33,8 @@ public class NotesDbContext :
     public DbSet<Author> Authors { get; set; }
 
     public DbSet<Book> Books { get; set; }
+    public DbSet<Note> Notes { get; set; }
+
 
     #region Entities from the modules
 
