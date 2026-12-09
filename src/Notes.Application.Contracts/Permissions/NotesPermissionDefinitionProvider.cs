@@ -11,15 +11,14 @@ public class NotesPermissionDefinitionProvider : PermissionDefinitionProvider
     {
         var myGroup = context.AddGroup(NotesPermissions.GroupName);
 
-        var booksPermission = myGroup.AddPermission(NotesPermissions.Books.Default, L("Permission:Books"));
-        booksPermission.AddChild(NotesPermissions.Books.Create, L("Permission:Books.Create"));
-        booksPermission.AddChild(NotesPermissions.Books.Edit, L("Permission:Books.Edit"));
-        booksPermission.AddChild(NotesPermissions.Books.Delete, L("Permission:Books.Delete"));
+        var notesPermission = myGroup.AddPermission(NotesPermissions.Notes.Default, L("Permission:Notes"));
+        notesPermission.AddChild(NotesPermissions.Notes.Create, L("Permission:Notes.Create"));
+        notesPermission.AddChild(NotesPermissions.Notes.Edit, L("Permission:Notes.Edit"));
+        notesPermission.AddChild(NotesPermissions.Notes.Delete, L("Permission:Notes.Delete"));
 
-        var authorsPermission = myGroup.AddPermission(NotesPermissions.Authors.Default, L("Permission:Authors"));
-        authorsPermission.AddChild(NotesPermissions.Authors.Create, L("Permission:Authors.Create"));
-        authorsPermission.AddChild(NotesPermissions.Authors.Edit, L("Permission:Authors.Edit"));
-        authorsPermission.AddChild(NotesPermissions.Authors.Delete, L("Permission:Authors.Delete"));
+        //var emailsPermission = myGroup.AddPermission(NotesPermissions.Emails.Default, L("Permission:Emails"));
+        //emailsPermission.AddChild(NotesPermissions.Emails.Send, L("Permission:Emails.Send"));
+
         //Define your own permissions here. Example:
         //myGroup.AddPermission(NotesPermissions.MyPermission1, L("Permission:MyPermission1"));
     }

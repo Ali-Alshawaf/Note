@@ -16,18 +16,12 @@ function configureRoutes() {
         layout: eLayoutType.application,
       },
       {
-        path: '/books',
-        name: '::Menu:Books',
-        iconClass: 'fas fa-book',
+        path: '/notes',
+        name: '::Menu:Notes',
+        iconClass: 'fas fa-note-sticky',
         layout: eLayoutType.application,
-        requiredPolicy: 'Notes.Books',
-      },
-      {
-        path: '/authors',
-        name: '::Menu:Authors',
-        iconClass: 'fas fa-user-edit',
-        layout: eLayoutType.application,
-        requiredPolicy: 'Notes.Authors',
+        requiredPolicy: 'Notes.Notes',
+        order: 2,
       },
   ]);
 }
