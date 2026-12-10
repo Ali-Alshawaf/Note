@@ -1,0 +1,33 @@
+<div class="container py-4">
+  <a class="btn btn-link px-0 mb-3" routerLink="/">
+    <i class="fa-solid fa-arrow-left me-1"></i>
+    {{ '::BackToCalendar' | abpLocalization }}
+  </a>
+
+  @if (note(); as note) {
+    <article class="card">
+      <div class="card-header">
+        <h1 class="h4 mb-0">{{ note.title }}</h1>
+      </div>
+      <div class="card-body">
+        <p class="note-detail-content">{{ note.content }}</p>
+        <dl class="row mb-0 mt-4">
+          <dt class="col-sm-3">{{ '::SendMessageTime' | abpLocalization }}</dt>
+          <dd class="col-sm-9">
+            @if (hasScheduledDate(note)) {
+              {{ note.sendMessageTime | date: 'medium' }}
+            } @else {
+              -
+            }
+          </dd>
+          <dt class="col-sm-3">{{ '::IsSent' | abpLocalization }}</dt>
+          <dd class="col-sm-9">{{ note.isSent ? ('::Yes' | abpLocalization) : ('::No' | abpLocalization) }}</dd>
+        </dl>
+      </div>
+    </article>
+  } @else {
+    <div class="card">
+      <div class="card-body">{{ '::LoadingNote' | abpLocalization }}</div>
+    </div>
+  }
+</div>

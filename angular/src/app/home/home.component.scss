@@ -1,166 +1,91 @@
-/* Styles for the home component */
-.card-bg-image {
-  position: absolute;
-  width: 630px;
-  height: auto;
-  bottom: 0;
-  right: 0;
-  z-index: 1;
+.calendar-month-label {
+  min-width: 10rem;
+  text-align: center;
 }
 
-.starting-content {
-  position: relative;
-  z-index: 2;
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-top: 1px solid var(--bs-border-color);
+  border-left: 1px solid var(--bs-border-color);
 }
 
-
-.getting-started-hero-card .card-body {
-  position: relative;
+.calendar-weekday,
+.calendar-day {
+  min-width: 0;
+  border-right: 1px solid var(--bs-border-color);
+  border-bottom: 1px solid var(--bs-border-color);
 }
 
-.abp-support {
-  width: 178px;
-  height: 30px;
-  background-image: url('/assets/images/getting-started/abp-support.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-weekday {
+  padding: 0.5rem 0.25rem;
+  font-weight: 600;
+  text-align: center;
 }
 
-.abp-community {
-  width: 215px;
-  height: 30px;
-  background-image: url('/assets/images/getting-started/abp-community.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-day {
+  min-height: 7rem;
+  padding: 0.35rem;
 }
 
-.abp-blog {
-  width: 142px;
-  height: 30px;
-  background-image: url('/assets/images/getting-started/abp-blog.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-day-outside {
+  color: var(--bs-secondary-color);
+  background-color: var(--bs-tertiary-bg);
 }
 
-.abp-studio {
-  width: 146px;
-  height: 30px;
-  background-image: url('/assets/images/getting-started/abp-studio.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-day-today {
+  outline: 2px solid var(--bs-primary);
+  outline-offset: -2px;
 }
 
-.abp-suite {
-  width: 132px;
-  height: 30px;
-  background-image: url('/assets/images/getting-started/abp-suite.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-day-number {
+  display: inline-flex;
+  min-width: 1.75rem;
+  min-height: 1.75rem;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
 }
 
-.logo-x {
-  width: 20px;
-  height: 20px;
-  background-image: url('/assets/images/getting-started/x.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-day-notes {
+  display: flex;
+  max-height: 5rem;
+  flex-direction: column;
+  gap: 0.2rem;
+  overflow-y: auto;
 }
 
-.entity-famework-core {
-  width: 84px;
-  height: 24px;
-  background-image: url('/assets/images/getting-started/entity-famework-core-dark.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-note {
+  overflow: hidden;
+  padding: 0.15rem 0.3rem;
+  border-radius: 0.2rem;
+  color: var(--bs-primary-text-emphasis);
+  background-color: var(--bs-primary-bg-subtle);
+  font-size: 0.75rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.mongo-db {
-  width: 85px;
-  height: 24px;
-  background-image: url('/assets/images/getting-started/mongo-db-dark.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
+.calendar-note:hover {
+  color: var(--bs-primary-text-emphasis);
+  background-color: var(--bs-primary-border-subtle);
 }
 
-.blazor {
-  width: 65px;
-  height: 20px;
-  background-image: url('/assets/images/getting-started/blazor-dark.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
-}
-
-.angular {
-  width: 82px;
-  height: 20px;
-  background-image: url('/assets/images/getting-started/angular-dark.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
-}
-
-.mvc-razor-pages {
-  width: 95px;
-  height: 20px;
-  background-image: url('/assets/images/getting-started/mvc-razor-pages-dark.svg');
-  background-size: contain;
-  background-repeat: no-repeat;
-}
-
-:host-context(.lpx-theme-dark) {
-  .abp-support {
-    background-image: url('/assets/images/getting-started/abp-support-white.svg');
+@media (max-width: 575.98px) {
+  .calendar-month-label {
+    min-width: 7rem;
   }
 
-  .abp-community {
-    background-image: url('/assets/images/getting-started/abp-community-white.svg');
+  .calendar-day {
+    min-height: 5rem;
+    padding: 0.2rem;
   }
 
-  .abp-blog {
-    background-image: url('/assets/images/getting-started/abp-blog-white.svg');
+  .calendar-day-notes {
+    max-height: 3rem;
   }
 
-  .logo-x {
-    background-image: url('/assets/images/getting-started/x-white.svg');
-  }
-
-  .abp-studio {
-    background-image: url('/assets/images/getting-started/abp-studio-white.svg');
-  }
-
-  .abp-suite {
-    background-image: url('/assets/images/getting-started/abp-suite-white.svg');
-  }
-
-  .entity-famework-core {
-    background-image: url('/assets/images/getting-started/entity-famework-core.svg');
-  }
-
-  .mongo-db {
-    background-image: url('/assets/images/getting-started/mongo-db.svg');
-  }
-
-  .blazor {
-    background-image: url('/assets/images/getting-started/blazor.svg');
-  }
-
-  .angular {
-    background-image: url('/assets/images/getting-started/angular.svg');
-  }
-
-  .mvc-razor-pages {
-    background-image: url('/assets/images/getting-started/mvc-razor-pages.svg');
-  }
-}
-
-
-@media (min-width: 1199px) {
-  .h-lg-100 {
-    height: 100% !important;
-  }
-}
-
-@media (min-width: 768px) {
-  .h-md-100 {
-    height: 100% !important;
+  .calendar-note {
+    font-size: 0.65rem;
   }
 }

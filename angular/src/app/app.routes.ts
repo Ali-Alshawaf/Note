@@ -23,6 +23,12 @@ export const APP_ROUTES: Routes = [
     loadChildren: () => import('@abp/ng.setting-management').then(c => c.createRoutes()),
   },
   {
+    path: 'notes/:id',
+    title: '::NoteDetails',
+    loadComponent: () => import('./note/note-detail.component').then(c => c.NoteDetailComponent),
+    canActivate: [authGuard, permissionGuard],
+  },
+  {
     path: 'notes',
     title: '::Menu:Notes',
     loadComponent: () => import('./note/note.component').then(c => c.NoteComponent),

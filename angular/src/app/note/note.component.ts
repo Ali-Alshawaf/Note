@@ -6,6 +6,7 @@ import {
 } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { DatePipe } from '@angular/common';
+import { ActivatedRoute } from '@angular/router';
 import { NgxDatatableModule } from '@swimlane/ngx-datatable';
 import {
   ListService,
@@ -44,6 +45,7 @@ import { NoteDto, NoteService } from '../proxy/notes';
 })
 export class NoteComponent {
   readonly list = inject(ListService);
+  private readonly route = inject(ActivatedRoute);
   private readonly noteService = inject(NoteService);
   private readonly fb = inject(FormBuilder);
   private readonly confirmation = inject(ConfirmationService);
@@ -62,6 +64,10 @@ export class NoteComponent {
     this.list.query$.subscribe(query => {
       this.noteService.getList(query).subscribe(result => this.notes.set(result));
     });
+
+    if (this.route.snapshot.queryParamMap.get('create') === 'true') {
+      this.createNote();
+    }
   }
 
   createNote() {
